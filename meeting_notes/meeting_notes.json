@@ -1,0 +1,109 @@
+{
+  "metadata": {
+    "generated_at": "2025-08-04T01:35:00.532418",
+    "source": "MeetingMind Backend",
+    "text_length": 1722
+  },
+  "summary": {
+    "brief_summary": "the main objective for the Q4 marketing campaign is to increase brand awareness by 25% and generate at least 500 new qualified leads . she emphasized the importance of aligning our messaging with the new product features that will be launched in November .",
+    "detailed_summary": "the meeting opened by outlining the main objective for the Q4 marketing campaign . she emphasized the importance of aligning our messaging with the new product features that will be launched in November . the development team is on track for the November release, but they need the marketing materials at least two weeks before the launch date . he suggested that we highlight the time-saving benefits of our product in the messaging, as this has been key factor in recent conversions . all team members to review draft messaging by Tuesday, October 15th at 2:00.0.com 'the end-dead meeting . and . target audience . in addition, . our . new . her goal is to increase brand awareness by 25% and the . this . next . it’ . people . but . they need to a . their . to the new e . we highlight . these .",
+    "bullet_points": "the meeting opened by outlining the main objective for the Q4 marketing campaign, which is to increase brand awareness by 25% and generate at least 500 new qualified leads . she emphasized the importance of aligning our messaging with the new product features that will be launched in November . the development team is on track for the November release, but they need the marketing materials at least two weeks before the launch date . Lisa proposed three potential design concepts and requested feedback from the team by Friday .",
+    "key_topics": [
+      "Campaign",
+      "Product",
+      "Team",
+      "Meeting",
+      "Marketing"
+    ],
+    "metrics": {
+      "original_length": 1722,
+      "brief_compression": 0.148664343786295,
+      "detailed_compression": 0.4634146341463415,
+      "bullet_compression": 0.3083623693379791
+    }
+  },
+  "action_items": {
+    "action_items": [
+      {
+        "text": "Action Items:\n- Sarah to finalize campaign budget by Thursday\n- Michael to provide detailed product specifications by Wednesday\n- Lisa to send design concepts to team by Friday\n- David to schedule customer interviews for next week\n- All team members to review draft messaging by Tuesday",
+        "assignee": "Lisa",
+        "deadline": "Friday",
+        "priority": "medium",
+        "confidence": 0.7
+      }
+    ],
+    "decisions": [],
+    "key_points": [
+      {
+        "text": "Project Kickoff Meeting - Q4 Marketing Campaign\n\nAttendees: Sarah Johnson (Marketing Director), Michael Chen (Product Manager), Lisa Rodriguez (Design Lead), David Park (Sales Director)\n\nAgenda:\n1.",
+        "importance": 1.4000000000000001,
+        "entities": [
+          "Project Kickoff Meeting - Q4 Marketing Campaign\n\nAttendees",
+          "Sarah Johnson",
+          "Michael Chen",
+          "Lisa Rodriguez",
+          "David Park",
+          "Agenda"
+        ]
+      },
+      {
+        "text": "Next steps\n\nMeeting Notes:\n\nSarah opened the meeting by outlining the main objective for the Q4 marketing campaign, which is to increase brand awareness by 25% and generate at least 500 new qualified leads.",
+        "importance": 0.65,
+        "entities": [
+          "Sarah",
+          "Q4"
+        ]
+      },
+      {
+        "text": "Action Items:\n- Sarah to finalize campaign budget by Thursday\n- Michael to provide detailed product specifications by Wednesday\n- Lisa to send design concepts to team by Friday\n- David to schedule customer interviews for next week\n- All team members to review draft messaging by Tuesday",
+        "importance": 0.55,
+        "entities": [
+          "Sarah",
+          "Michael"
+        ]
+      }
+    ],
+    "entities": {
+      "PERSON": [
+        "Sarah Johnson",
+        "Michael Chen",
+        "Lisa Rodriguez",
+        "David Park",
+        "Agenda",
+        "Sarah",
+        "Michael",
+        "Lisa",
+        "David"
+      ],
+      "ORG": [
+        "Project Kickoff Meeting - Q4 Marketing Campaign\n\nAttendees"
+      ],
+      "DATE": [
+        "November",
+        "at least two weeks",
+        "Friday",
+        "Thursday",
+        "Wednesday",
+        "next week",
+        "Tuesday",
+        "Tuesday, October 15th"
+      ],
+      "TIME": [
+        "2:00 PM"
+      ],
+      "MONEY": [],
+      "PRODUCT": [
+        "Q4"
+      ]
+    },
+    "statistics": {
+      "total_sentences": 16,
+      "total_words": 308,
+      "action_items_count": 1,
+      "decisions_count": 0,
+      "key_points_count": 3,
+      "people_mentioned": 9,
+      "organizations_mentioned": 1
+    }
+  }
+}
